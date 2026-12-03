@@ -60,7 +60,7 @@ jobs:
           cache: npm
       # Runtime dependencies only: the test tooling (vitest 4) needs Node 20.
       - run: npm ci --omit=dev --ignore-scripts
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           name: dist
           path: dist/
